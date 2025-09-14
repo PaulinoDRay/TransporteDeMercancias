@@ -7,17 +7,21 @@ public class Camion {
 	private String modelo;
 	private int año;
 	
+	// Nuevo atributo para branches1 - usoCamionRama1
+    private int carga;
+    
 	// A partir de esta parte están los Métodos Constructores
 	public Camion() {
 	}
 
 
 	
-	public Camion(String idCamion, String marca, String modelo, int año) {
+	public Camion(String idCamion, String marca, String modelo, int año, int carga) {
 		this.idCamion = idCamion;
 		this.marca = marca;
 		this.modelo = modelo;
 		this.año = año;
+		this.carga = carga;  // En bramches1 - usoCamionRama1
 	}
 
 
@@ -53,15 +57,24 @@ public class Camion {
 	public void setAño(int año) {
 		this.año = año;
 	}
-
+	
+	// En bramches1 - usoCamionRama1
+	public int getCarga() {
+        return carga;
+    }
+	
+	 public void setCarga(int carga) {
+	        this.carga = carga;
+	}
 
 
 	@Override
 	 //Método toString
 	public String toString() {
-		return "Camion [IdCAMIÓN=" + idCamion + 
-				"\nMARCA=" + marca + 
-				"\nMODELO=" + modelo + 
-				"\nAÑO=" + año + "\t]";
+		return "Camion IdCAMIÓN=" + idCamion + 
+				"\tMARCA=" + marca + 
+				"\tMODELO=" + modelo + 
+				"\tAÑO=" + año + 
+				"\tCARGA=" + carga + "kg\n]";
 	}
 }
